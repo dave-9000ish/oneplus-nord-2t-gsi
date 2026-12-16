@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="config_udfps_sensor_props" translatable="false">
+        <item>540</item>
+        <item>2130</item>
+        <item>115</item>
+    </integer-array>
+    <string name="config_displayLightSensorType" translatable="false">android.sensor.wise_light</string>
+</resources>

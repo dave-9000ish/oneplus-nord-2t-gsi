@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="suc_footer_bar_button_align_end">true</bool>
+    <dimen name="sud_glif_expressive_footer_bar_min_height">28dp</dimen>
+    <dimen name="sud_glif_footer_bar_min_height_material_you">28dp</dimen>
+    <dimen name="sud_glif_footer_bar_min_height">28dp</dimen>
+    <dimen name="sud_glif_expressive_footer_button_min_height">28dp</dimen>
+    <dimen name="sud_glif_expressive_footer_button_radius">14dp</dimen>
+    <dimen name="sud_glif_expressive_footer_button_text_size">12sp</dimen>
+    <dimen name="sud_glif_expressive_footer_button_text_line_spacing_extra">0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_padding_top">0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_padding_bottom">0dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_vertical_material_you">0dp</dimen>
+    <dimen name="sud_glif_footer_padding_vertical">0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_start">220dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_end">8dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_start_material_you">220dp</dimen>
+    <dimen name="sud_glif_footer_bar_padding_end_material_you">8dp</dimen>
+</resources>

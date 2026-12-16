@@ -1,0 +1,24 @@
+# Large stock OTA / GSI images and host tools
+stock/
+gsi/
+tools/
+
+# Device-specific serial / property dumps
+device-props.txt
+fastboot-getvar.txt
+fastbootd-getvar.txt
+
+# Proprietary vendor binary (generated locally via scripts/patch_anc_hal.py)
+magisk-module/odm/lib64/anc.hal.so
+
+# Compiled overlay APKs and intermediate build artifacts
+magisk-module/system/product/overlay/*.apk
+*.apk
+*.apk.idsig
+compiled.zip
+*.zip
+*.img
+*.xz
+*.bin
+*.log
+.DS_Store

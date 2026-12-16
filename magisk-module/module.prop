@@ -1,0 +1,6 @@
+id=nord2t_hardware_fix
+name=OnePlus Nord 2T Hardware Fix
+version=1.0
+versionCode=1
+author=dave-9000ish
+description=Alert Slider daemon and optical in-display fingerprint (FOD) fixes for OnePlus Nord 2T (CPH2399) GSI
